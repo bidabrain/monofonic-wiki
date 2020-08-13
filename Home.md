@@ -3,10 +3,12 @@
 Wiki is work in progress
 
 ## Cloning the repository
-To clone the repository using git, simply type
+
+To clone the repository using git including submodules (currently only CLASS is used as a submodule), type:
 ```
-$ git clone https://bitbucket.org/ohahn/monofonic.git
+$ git clone --recurse-submodules https://<username>@bitbucket.org/ohahn/monofonic.git
 ```
+
 You find instructions for building and configuring MUSIC2 below.
 
 ## Contents of the Manual:

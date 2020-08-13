@@ -14,10 +14,10 @@ You find instructions for building, configuring, and running MUSIC2 below.
 ## Contents of the Manual:
 
 * [Introduction](https://bitbucket.org/ohahn/monofonic/wiki/Introduction)
-* [Installing Third-Party Libraries](https://bitbucket.org/ohahn/monofonic/wiki/InstallingLibraries)
-* [Building MUSIC2 and the Makefile](https://bitbucket.org/ohahn/monofonic/wiki/BuildingMusic)
-* [Running MUSIC2](https://bitbucket.org/ohahn/monofonic/wiki/RunningMusic)
-* [The Configuration File](https://bitbucket.org/ohahn/monofonic/wiki/ConfigurationFile)
-* [The Output Plugins](https://bitbucket.org/ohahn/monofonic/wiki/OutputPlugins)
+* [Installing Third-Party Libraries](https://bitbucket.org/ohahn/monofonic/wiki/InstallingLibraries) -- explains which 3rd party libraries (FFTW3, GSL, HDF5, etc.) are needed and how to install them if you don't have them. 
+* [Building MUSIC2 and compile-time options](https://bitbucket.org/ohahn/monofonic/wiki/BuildingMusic2) -- explains how to configure the code using the `CMake` tool, how to build, and which compile-time options exist.
+* [Running MUSIC2](https://bitbucket.org/ohahn/monofonic/wiki/RunningMusic2) -- explains how to run the code on various architectures.
+* [The Configuration File](https://bitbucket.org/ohahn/monofonic/wiki/ConfigurationFile) -- explains the possible options and their defaults of the configuration file that controls the code functionality.
+* [The Output Plugins](https://bitbucket.org/ohahn/monofonic/wiki/OutputPlugins) -- explains details of the various output modules.
 * [A sample configuration file](https://bitbucket.org/ohahn/monofonic/wiki/SampleConfigurationFile)
 * [Extending MUSIC2](https://bitbucket.org/ohahn/monofonic/wiki/ExtendingMUSIC2)

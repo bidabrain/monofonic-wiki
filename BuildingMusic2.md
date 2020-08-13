@@ -37,29 +37,22 @@ This is necessary since Apple's compilers haven't supported OpenMP for years.
 After calling `ccmake' you can make several compile-time choices which affect the performance of MUSIC2. They are:
 
 - BUILD_TYPE:
-
   the type of build you want to carry out. Unless you know what you are doing, this should be set to `Release`.
 
 - CODE_PRECISION:
-
   this controls the internal precision and can be `FLOAT`, `DOUBLE` or `LONGDOUBLE`. Note that you need to have the corresponding FFTW3 libraries installed!
 
 - ENABLE_MPI:
-  
   this needs to be enabled if you want to run on distributed memory architectures, for small runs or if you don't have MPI installed, you can also disable it.
 
 - CONVOLVER_TYPE:
-  
   this controls whether in quadratic and higher order non-linearities in the LPT terms a correct dealiasing is performed using Orszag's 3/2 padding (setting `ORSZAG`) or whether this is ignored (setting to `NAIVE`) which leads to some level of errors in higher order terms but faster code execution and slimmer memory footprint.
 
 - ENABLE_CLASS:
-  
   this will compile the CLASS submodule (if it has been cloned recursively along with MUSIC2). Disable if you don't need or want to use CLASS.
 
 - ENABLE_PANPHASIA:
-
   this enables the [PANPHASIA white noise generator](http://icc.dur.ac.uk/Panphasia.php). Note that in order to use this option, you have to agree to the license conditions given [on the website](http://icc.dur.ac.uk/Panphasia.php)
 
 - ENABLE_PLT:
-
   this enables the PLT (Particle Linear Theory) correction module which can be used to suppress particle discreteness errors at early times. See the code paper for details.

@@ -5,10 +5,10 @@ If you haven't already, recursively clone the git code repository. If you intend
 $ git clone --recurse-submodules https://bitbucket.org/ohahn/monofonic.git
 ```
 
-This will download the code and CLASS and store everything in a subdirectory `monofonic' in the directory in which you currently are.
+This will download the code and CLASS and store everything in a subdirectory `monofonic` in the directory in which you currently are.
 
 # Building the code
-Note that MUSIC2 requires a C++14 compatible C++ compiler (i.e. you need a not too ancient GCC or Intel C/C++ installation -- other compilers have not been tested). CMake requires out of source builds, i.e. you need to create first a build directory. Then you can configure the compile time options of the code using the `ccmake' configuration tool, and finally build the executable:
+Note that MUSIC2 requires a C++14 compatible C++ compiler (i.e. you need a not too ancient GCC or Intel C/C++ installation -- other compilers have not been tested). CMake requires out of source builds, i.e. you need to create first a build directory. Then you can configure the compile time options of the code using the `ccmake` configuration tool, and finally build the executable:
 ```
 $ mkdir monofonic/build; cd monofonic/build
 	
@@ -38,11 +38,11 @@ After calling `ccmake' you can make several compile-time choices which affect th
 
 - BUILD_TYPE:
 
-  the type of build you want to carry out. Unless you know what you are doing, this should be set to `Release'.
+  the type of build you want to carry out. Unless you know what you are doing, this should be set to `Release`.
 
 - CODE_PRECISION:
 
-  this controls the internal precision and can be FLOAT, DOUBLE or LONGDOUBLE. Note that you need to have the corresponding FFTW3 libraries installed!
+  this controls the internal precision and can be `FLOAT`, `DOUBLE` or `LONGDOUBLE`. Note that you need to have the corresponding FFTW3 libraries installed!
 
 - ENABLE_MPI:
   
@@ -50,7 +50,7 @@ After calling `ccmake' you can make several compile-time choices which affect th
 
 - CONVOLVER_TYPE:
   
-  this controls whether in quadratic and higher order non-linearities in the LPT terms a correct dealiasing is performed using Orszag's 3/2 padding (setting `ORSZAG') or whether this is ignored (setting to `NAIVE') which leads to some level of errors in higher order terms but faster code execution and slimmer memory footprint.
+  this controls whether in quadratic and higher order non-linearities in the LPT terms a correct dealiasing is performed using Orszag's 3/2 padding (setting `ORSZAG`) or whether this is ignored (setting to `NAIVE`) which leads to some level of errors in higher order terms but faster code execution and slimmer memory footprint.
 
 - ENABLE_CLASS:
   

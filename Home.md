@@ -4,12 +4,12 @@ Wiki is work in progress
 
 ## Cloning the repository
 
-To clone the repository using git including submodules (currently only CLASS is used as a submodule), type:
+To clone the repository using git including submodules (currently only [CLASS](https://lesgourg.github.io/class_public/class.html) is used as a submodule in order to perform the linear Einstein-Boltzmann evolution), type:
 ```
 $ git clone --recurse-submodules https://<username>@bitbucket.org/ohahn/monofonic.git
 ```
 
-You find instructions for building and configuring MUSIC2 below.
+You find instructions for building, configuring, and running MUSIC2 below.
 
 ## Contents of the Manual:
 

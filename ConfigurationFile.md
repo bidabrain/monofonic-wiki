@@ -53,9 +53,11 @@ For parameter 'transfer', which controls the transfer function to be used, there
 
 
 Additional (non-standard, and by default disabled) options:
+
 | key  |  description | type |
 | ---------- | ------------ | ---- |
-| LSS_aniso_lx,ly,lz | Option to generate ICs for anisotropic simulations (works up to 2LPT), as used in [Stucker et al. 2020](https://arxiv.org/abs/2003.06427) |
+| LSS_aniso_lx,ly,lz | Option to generate ICs for anisotropic simulations (works up to 2LPT), as used in [Stucker et al. 2020](https://arxiv.org/abs/2003.06427) | real |
+
 
 ## The [random] Section
 

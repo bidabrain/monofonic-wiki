@@ -22,6 +22,8 @@ General setup for the simulation box as well as code behaviour control is define
 | DoFixing | Perform mode amplitude fixing à la Angulo&Pontzen to reduce cosmic variance | bool |
 | DoInverted | Invert initial potential to run a 'paired' simulation | bool |
 | ParticleLoad | Initial particle pre-IC load, can be 'sc' (1x), 'bcc' (2x), 'fcc' (4x) (increases number of particles by indicated factor) or 'glass'. When baryons are enabled, only 'sc' and 'fcc' are possible. | string |
+| GlassFileName | if `ParticleLoad = glass` then this specifies the glass particle file (Gadget HDF5 file) | string |
+| GlassTiles | if `ParticleLoad = glass` then this specifies how many times the glass load shall be replicated per linear dimension | int |
 
 ## The [cosmology] section
 This section controls the cosmological paramters to be used as well as the transfer function used to initialise the perturbations.

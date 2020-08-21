@@ -57,6 +57,9 @@ After calling `ccmake' you can make several compile-time choices which affect th
 - ENABLE_PLT:
   this enables the PLT (Particle Linear Theory) correction module which can be used to suppress particle discreteness errors at early times. See the code paper for details.
 
+- ENABLE_GENERICIO:
+  this enables the `genericio` output plugin, which can write the initial conditions in the [GenericIO](https://xgitlab.cels.anl.gov/hacc/genericio) file format used by the [HACC](https://press3.mcs.anl.gov/cpac/projects/hacc/) simulation code. To enable the plugin, an MPI compiler is required.
+
 
 # Running the code
 

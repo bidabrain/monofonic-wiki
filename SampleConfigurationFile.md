@@ -1,14 +1,9 @@
 # Example configuration file
 
-This sample config file for monofonIC - MUSIC2 generates 3LPT ICs for a 512^3 particle total matter N-body simulation of a 250 h-1 Mpc box.
+This sample config file for monofonIC - MUSIC2 generates 3LPT ICs for a 128^3 particle total matter N-body simulation of a 300 h-1 Mpc box.
 
 
 ```
-#########################################################################################
-# Example conf file for MUSIC2 - monofonIC single resolution simulation ICs
-#########################################################################################
-
-#########################################################################################
 [setup]
 # number of grid cells per linear dimension for calculations = particles for sc initial load
 GridRes         = 128
@@ -38,8 +33,8 @@ ParticleLoad    = sc
 #GlassFileName   = glass128.hdf5
 #GlassTiles      = 1
 
-
 #########################################################################################
+
 [cosmology]
 ## transfer = ... specifies the Einstein-Boltzmann plugin module
 # transfer        = eisenstein   # Eisenstein&Hu fitting formula
@@ -74,6 +69,7 @@ ZeroRadiation   = true # For Back-scaling: set to false if your simulation code 
 # LSS_aniso_lz    = -0.2
 
 #########################################################################################
+
 [random]
 ## generator = ... specifies the random field generator plugin module
 generator       = NGENIC
@@ -88,11 +84,13 @@ seed            = 9001
 
 
 #########################################################################################
+
 [execution]
 NumThreads      = 8
 
 
 #########################################################################################
+
 [output]
 ## format = .... specifies the output plugin module
 

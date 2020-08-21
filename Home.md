@@ -1,6 +1,6 @@
 # MUSIC2 -- monofonIC - User Manual
 
-Wiki is work in progress
+Wiki is work in progress. If you feel that important information is missing, please get in touch or consider contributing (see CONTRIBUTING.md).
 
 ## Cloning the repository
 

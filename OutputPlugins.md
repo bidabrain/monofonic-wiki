@@ -59,7 +59,12 @@ This is the format for Arepo. The specific options in section [output] are
 
 --------------------------
 
-## The HACC plugin
-This is the format for HACC. The specific options  in section [output] ar
+## The GenericIO plugin
+This is the format for HACC. The GenericIO plugin needs to be enabled during compile-time, see [compile-time options](https://bitbucket.org/ohahn/monofonic/wiki/BuildingMusic2).
+The specific options in section [output] are
+
+| key  |  description | type |
+| ---------- | ------------ | ---- |
+| GenericIO_HACCHydro  | Specify if initial conditions for the `HACC trunk` (false) or `HACC-Hydro` (true) branch shall be generated. Default: false | bool |
 
 --------------------------

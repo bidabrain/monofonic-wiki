@@ -18,9 +18,9 @@ General setup for the simulation box as well as code behaviour control is define
 | BoxLength | The size of the full simulation box in comoving Mpc/h | real |
 | zstart | The starting redshift for the simulation | real |
 | LPTorder | order of the LPT truncation (1,2, or 3) | int |
-| DoBaryons | Set to yes if also initial conditions for baryons shall be generated | bool |
-| DoFixing | Perform mode amplitude fixing à la Angulo&Pontzen to reduce cosmic variance | bool |
-| DoInverted | Invert initial potential to run a 'paired' simulation | bool |
+| DoBaryons | Set to yes if also initial conditions for baryons shall be generated (default:false) | bool |
+| DoFixing | Perform mode amplitude fixing à la Angulo&Pontzen to reduce cosmic variance (default:false) | bool |
+| DoInversion | Invert initial potential to run a 'paired' simulation (default:false) | bool |
 | ParticleLoad | Initial particle pre-IC load, can be 'sc' (1x), 'bcc' (2x), 'fcc' (4x) (increases number of particles by indicated factor) or 'glass'. When baryons are enabled, only 'sc' and 'fcc' are possible. | string |
 | GlassFileName | if `ParticleLoad = glass` then this specifies the glass particle file (Gadget HDF5 file) | string |
 | GlassTiles | if `ParticleLoad = glass` then this specifies how many times the glass load shall be replicated per linear dimension | int |
@@ -38,8 +38,8 @@ This section controls the cosmological paramters to be used as well as the trans
 | Omega_L | The cosmological constant density parameter (now) | real |
 | Omega_b | The baryon density parameter (now) | real |
 | H0 | The Hubble constant (now), in km/s/Mpc | real |
-| sigma_8 | Normalization of the power spectrum (alternatively `A_s` can be specified. | real |
-| A_s | Normalization of the power spectrum (alternatively `sigma_8` can be specified. | real |
+| sigma_8 | Normalization of the power spectrum | real |
+| A_s | Normalization of the power spectrum (alternative to `sigma_8` when using CLASS) | real |
 | nspec | Power law index of the density perturbation spectrum after inflation | real |
 | w_0 | dark energy EOS parameter | real |
 | w_a | dark energy time-dependent EOS parameter | real |
@@ -47,7 +47,7 @@ This section controls the cosmological paramters to be used as well as the trans
 | Tcmb | CMB temperature today | real | 
 | YHe |Helium abundance. This is used to compute the initial gas temperature if baryons are present. (Will only be used if the simulation code supports reading temperature fields). Optional. Default value: 0.248. | real |
 | gamma | Adiabatic exponent. This is used to compute the initial gas temperature if baryons are present. (Will only be used if the simulation code supports reading temperature fields). Optional. Default value: 5/3 | real |
-| ZeroRadiation | This will set Omega_r to zero instead of the value inferred from Neff and Tcmb, use if simulation code does not include Omega_r. | real |
+| ZeroRadiation | For Back-scaling. This will set Omega_r to zero instead of the value inferred from Neff and Tcmb, use if simulation code does not include Omega_r. | real |
 
 
 For parameter 'transfer', which controls the transfer function to be used, there are various options, with different additional parameters that need to be set. MUSIC comes with the following default plug-ins:
@@ -64,6 +64,18 @@ Additional (non-standard, and by default disabled) options:
 
 
 ## The [random] Section
+
+| key  |  description | type |
+| ---------- | ------------ | ---- |
+| generator | Random number generator module, can be `MUSIC1`, `NGENIC`, or `PANPHASIA` currently  | string |
+
+For parameter 'generator', which controls the transfer function to be used, there are various options, with different additional parameters that need to be set. MUSIC comes with the following default plug-ins:
+
+- `MUSIC1` - The MUSIC1 multi-scale random number generator is provided for convenience. Warning: MUSIC1 generator is not MPI parallel (yet) (memory is needed for full field on each task). Specify seeds as before, i.e. e.g. `seed[7] = 12345`, `seed[8] = 23456`, ...
+
+- `NGENIC` - NGenIC compatible random number generator module compatible with [V. Springel's original code](https://www.h-its.org/2014/11/05/ngenic-code/) as well as the [2LPT code by Pueblas&Scoccmiarro](https://cosmo.nyu.edu/roman/2LPT/). You need to specify one single seed as e.g. `seed = 1234`.
+
+- `PANPHASIA` - The PANPHASIA generator uses a plugin based on original code by A. Jenkins. Warning: Before using this module, please make sure you read and agree to the distinct license requirements by registering on the website http://icc.dur.ac.uk/Panphasia.php . Requires specification of a descriptor, e.g. `descriptor = [Panph1,L10,(800,224,576),S9,CH1564365824,MXXL]`
 
 
 ## The [output] Section

@@ -86,8 +86,7 @@ Output in MUSIC is performed using output plug-ins. The parameters that are give
 
 | key  |  description | type |
 | ---------- | ------------ | ---- |
-| format  | "the string identifier that selects the plug-in. Standard plug-ins are
-generic, gadget, grafic2 (for RAMSES e.g.) and enzo. | string |
+| format  | "the string identifier that selects the plug-in. Standard plug-ins are `generic`, `gadget2`, `gadget_hdf5`, `grafic2` (for RAMSES e.g.) and `genericio` (for HACC). | string |
 | filename | name and path of the file (or directory - depending on the plug-in) where the output data will be stored | string |
 
 ## The [execution] Section 

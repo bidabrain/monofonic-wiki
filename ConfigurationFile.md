@@ -19,6 +19,7 @@ General setup for the simulation box as well as code behaviour control is define
 | zstart | The starting redshift for the simulation | real |
 | LPTorder | order of the LPT truncation (1,2, or 3) | int |
 | DoBaryons | Set to yes if also initial conditions for baryons shall be generated (default:false) | bool |
+| DoBaryonVrel | Set to yes if relative velocity decaying mode between CDM and baryons shall be included at first order (default:false) | bool |
 | DoFixing | Perform mode amplitude fixing à la Angulo&Pontzen to reduce cosmic variance (default:false) | bool |
 | DoInversion | Invert initial potential to run a 'paired' simulation (default:false) | bool |
 | ParticleLoad | Initial particle pre-IC load, can be 'sc' (1x), 'bcc' (2x), 'fcc' (4x) (increases number of particles by indicated factor) or 'glass'. When baryons are enabled, only 'sc' and 'fcc' are possible. | string |
@@ -34,6 +35,18 @@ This section controls the cosmological paramters to be used as well as the trans
 | ---------- | ------------ | ---- |
 | transfer | Transfer function module, can be `CLASS`, `CAMB_file`, `eisenstein` or custom module (see below)  | string |
 | ztarget | target redshift of the simulation, back-scaling will be performed from there to `zstart` | real |
+| ZeroRadiation | For Back-scaling. This will set Omega_r to zero instead of the value inferred from Neff and Tcmb, use if simulation code does not include Omega_r. | real |
+
+Instead of specifying specific cosmological parameters, it is possible to directly load parameter sets as given from recent publications.
+
+| key  |  description | type |
+| ---------- | ------------ | ---- |
+| ParameterSet | Choose from pre-defined sets of parameters, e.g. `Planck2018EE`, `Planck2018EE+BAO+SN`, default `None' | string |
+
+Instead of parameter sets, it is of course always possible to set each parameter individually, set `ParameterSet = none` in this case.
+
+| key  |  description | type |
+| ---------- | ------------ | ---- |
 | Omega_m | The total matter density parameter (now) | real |
 | Omega_L | The cosmological constant density parameter (now) | real |
 | Omega_b | The baryon density parameter (now) | real |
@@ -47,7 +60,7 @@ This section controls the cosmological paramters to be used as well as the trans
 | Tcmb | CMB temperature today | real | 
 | YHe |Helium abundance. This is used to compute the initial gas temperature if baryons are present. (Will only be used if the simulation code supports reading temperature fields). Optional. Default value: 0.248. | real |
 | gamma | Adiabatic exponent. This is used to compute the initial gas temperature if baryons are present. (Will only be used if the simulation code supports reading temperature fields). Optional. Default value: 5/3 | real |
-| ZeroRadiation | For Back-scaling. This will set Omega_r to zero instead of the value inferred from Neff and Tcmb, use if simulation code does not include Omega_r. | real |
+
 
 
 For parameter 'transfer', which controls the transfer function to be used, there are various options, with different additional parameters that need to be set. MUSIC comes with the following default plug-ins:

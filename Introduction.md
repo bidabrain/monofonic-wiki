@@ -26,7 +26,7 @@ The current version of monofonIC MUSIC2 has the following features (the list is 
 
 - Multiple Einstein-Boltzmann modules: direct interface with [CLASS](https://lesgourg.github.io/class_public/class.html), file input from CAMB, and fitting formulae (Eisenstein&Hu).
 
-- Multiple output modules for RAMSES, Arepo, Gadget-2/3, and HACC (courtesy M.Buehlmann) via plugins (Swift and Nyx are next). 
+- Multiple output modules for RAMSES, Arepo, Swift, Gadget-2/3/4, and HACC (courtesy M.Buehlmann) via plugins (Nyx should be next). 
 
 - Multiple random number modules (MUSIC1, NGenIC, Panphasia,...) (A new MUSIC2 module is in development)
 

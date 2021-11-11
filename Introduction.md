@@ -41,6 +41,6 @@ New modules/plugins can be easily added (see how to contribute in CONTRIBUTING.m
 
 ## The future
 
-There will ultimately also be a zoom version of MUSIC2 again, hopefully in 2021, so stay tuned. 
+There will ultimately also be a zoom version of MUSIC2 again, hopefully in 2022, so stay tuned. 
 
 If you want to contribute to the future development of MUSIC2, or are thinking about a possible research project in its context, don't hesitate to get in touch.

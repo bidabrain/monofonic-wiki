@@ -56,7 +56,10 @@ Instead of parameter sets, it is of course always possible to set each parameter
 | nspec | Power law index of the density perturbation spectrum after inflation | real |
 | w_0 | dark energy EOS parameter | real |
 | w_a | dark energy time-dependent EOS parameter | real |
-| Neff | effective number of relativistic species | real |
+| N_ur | number of ultra-relativistic (massless) neutrinos | real |
+| m_nu1 | mass of first neutrino species [eV] | real |
+| m_nu2 | mass of second neutrino species [eV] | real |
+| m_nu3 | mass of third neutrino species [eV] | real |
 | Tcmb | CMB temperature today | real | 
 | YHe |Helium abundance. This is used to compute the initial gas temperature if baryons are present. (Will only be used if the simulation code supports reading temperature fields). Optional. Default value: 0.248. | real |
 | gamma | Adiabatic exponent. This is used to compute the initial gas temperature if baryons are present. (Will only be used if the simulation code supports reading temperature fields). Optional. Default value: 5/3 | real |
